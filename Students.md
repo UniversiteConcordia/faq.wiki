@@ -1,2 +1,2 @@
-1. What happens when you DISC a class?
+# 1. What happens when you DISC a class?
 A DISC grade is given on a student's academic record (transcript) but does not affect the student's GPA. However, the student is financially responsible for the payment of all tuition and other fees pertaining to the course i.e. the money paid for the course is non refundable and to repeat the course, the required fees shall be paid again.
